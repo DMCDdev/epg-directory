@@ -6,63 +6,6 @@
     <display-name lang="en">All TV</display-name>
     <display-name lang="en">AllTV.ph</display-name>
   </channel>
-  <programme start="20261207053000 +0800" stop="20261207060000 +0800" channel="AllTV.ph">
-    <title lang="en">Kapamilya Daily Mass</title>
-  </programme>
-  <programme start="20261207060000 +0800" stop="20261207073000 +0800" channel="AllTV.ph">
-    <title lang="en">Knowledge Channel School Anywhere</title>
-  </programme>
-  <programme start="20261207073000 +0800" stop="20261207080000 +0800" channel="AllTV.ph">
-    <title lang="en">The Flying House</title>
-  </programme>
-  <programme start="20261207080000 +0800" stop="20261207083000 +0800" channel="AllTV.ph">
-    <title lang="en">Superbook Reimagined (season 5)</title>
-  </programme>
-  <programme start="20261207083000 +0800" stop="20261207103000 +0800" channel="AllTV.ph">
-    <title lang="en">Blockbusters sa Umaga</title>
-  </programme>
-  <programme start="20261207103000 +0800" stop="20261207110000 +0800" channel="AllTV.ph">
-    <title lang="en">ALLTV2 News: Mabilis Lang 'To</title>
-  </programme>
-  <programme start="20261207110000 +0800" stop="20261207120000 +0800" channel="AllTV.ph">
-    <title lang="en">Face to Face with Ate Koring</title>
-  </programme>
-  <programme start="20261207120000 +0800" stop="20261207143000 +0800" channel="AllTV.ph">
-    <title lang="en">It's Showtime</title>
-  </programme>
-  <programme start="20261207143000 +0800" stop="20261207151500 +0800" channel="AllTV.ph">
-    <title lang="en">Mommy Guard</title>
-  </programme>
-  <programme start="20261207151500 +0800" stop="20261207160000 +0800" channel="AllTV.ph">
-    <title lang="en">Senior High (rerun)</title>
-  </programme>
-  <programme start="20261207160000 +0800" stop="20261207173000 +0800" channel="AllTV.ph">
-    <title lang="en">Kapamilya Gold Hits</title>
-  </programme>
-  <programme start="20261207173000 +0800" stop="20261207174500 +0800" channel="AllTV.ph">
-    <title lang="en">TV Patrol Express</title>
-  </programme>
-  <programme start="20261207174500 +0800" stop="20261207183000 +0800" channel="AllTV.ph">
-    <title lang="en">Minute to Win It</title>
-  </programme>
-  <programme start="20261207183000 +0800" stop="20261207200000 +0800" channel="AllTV.ph">
-    <title lang="en">TV Patrol</title>
-  </programme>
-  <programme start="20261207200000 +0800" stop="20261207204500 +0800" channel="AllTV.ph">
-    <title lang="en">Coco Martin: Sigabo</title>
-  </programme>
-  <programme start="20261207204500 +0800" stop="20261207213000 +0800" channel="AllTV.ph">
-    <title lang="en">The Loyalty Game: Level Up!</title>
-  </programme>
-  <programme start="20261207213000 +0800" stop="20261207221500 +0800" channel="AllTV.ph">
-    <title lang="en">Love at First Spike</title>
-  </programme>
-  <programme start="20261207221500 +0800" stop="20261207230000 +0800" channel="AllTV.ph">
-    <title lang="en">Breeze by the Sea</title>
-  </programme>
-  <programme start="20261207230000 +0800" stop="20261208000000 +0800" channel="AllTV.ph">
-    <title lang="en">The World Tonight</title>
-  </programme>
   <programme start="20261208053000 +0800" stop="20261208060000 +0800" channel="AllTV.ph">
     <title lang="en">Kapamilya Daily Mass</title>
   </programme>
@@ -342,14 +285,14 @@
   <programme start="20261212193000 +0800" stop="20261212203000 +0800" channel="AllTV.ph">
     <title lang="en">Kapamilya, Deal or No Deal (season 6)</title>
   </programme>
-  <programme start="20261212203000 +0800" stop="20261212213000 +0800" channel="AllTV.ph">
-    <title lang="en">MMK: Maaalala Mo Kaya</title>
+  <programme start="20261212203000 +0800" stop="20261212233000 +0800" channel="AllTV.ph">
+    <title lang="en">Share the Blessing: The 2026 ABS-CBN Studios and TV5 Entertainment Christmas Special (Part 1)</title>
   </programme>
-  <programme start="20261212213000 +0800" stop="20261212223000 +0800" channel="AllTV.ph">
-    <title lang="en">Matteo G. Primetime</title>
+  <programme start="20261212233000 +0800" stop="20261213003000 +0800" channel="AllTV.ph">
+    <title lang="en">MMK: Maaalala Mo Kaya (ALLTV2 and A2Z Only)</title>
   </programme>
-  <programme start="20261212223000 +0800" stop="20261213003000 +0800" channel="AllTV.ph">
-    <title lang="en">Super Kapamilya Blockbusters</title>
+  <programme start="20261212003000 +0800" stop="20261212023000 +0800" channel="AllTV.ph">
+    <title lang="en">Super Kapamilya Blockbusters (ALLTV2 Only)</title>
   </programme>
   <programme start="20261213060000 +0800" stop="20261213070000 +0800" channel="AllTV.ph">
     <title lang="en">The Healing Eucharist</title>
@@ -407,5 +350,62 @@
   </programme>
   <programme start="20261213230000 +0800" stop="20261214000000 +0800" channel="AllTV.ph">
     <title lang="en">Sunday's Best</title>
+  </programme>
+  <programme start="20261214053000 +0800" stop="20261214060000 +0800" channel="AllTV.ph">
+    <title lang="en">Kapamilya Daily Mass</title>
+  </programme>
+  <programme start="20261214060000 +0800" stop="20261214073000 +0800" channel="AllTV.ph">
+    <title lang="en">Knowledge Channel School Anywhere</title>
+  </programme>
+  <programme start="20261214073000 +0800" stop="20261214080000 +0800" channel="AllTV.ph">
+    <title lang="en">The Flying House</title>
+  </programme>
+  <programme start="20261214080000 +0800" stop="20261214083000 +0800" channel="AllTV.ph">
+    <title lang="en">Superbook Reimagined (season 5)</title>
+  </programme>
+  <programme start="20261214083000 +0800" stop="20261214103000 +0800" channel="AllTV.ph">
+    <title lang="en">Blockbusters sa Umaga</title>
+  </programme>
+  <programme start="20261214103000 +0800" stop="20261214110000 +0800" channel="AllTV.ph">
+    <title lang="en">ALLTV2 News: Mabilis Lang 'To</title>
+  </programme>
+  <programme start="20261214110000 +0800" stop="20261214120000 +0800" channel="AllTV.ph">
+    <title lang="en">Face to Face with Ate Koring</title>
+  </programme>
+  <programme start="20261214120000 +0800" stop="20261214143000 +0800" channel="AllTV.ph">
+    <title lang="en">It's Showtime</title>
+  </programme>
+  <programme start="20261214143000 +0800" stop="20261214151500 +0800" channel="AllTV.ph">
+    <title lang="en">Mommy Guard</title>
+  </programme>
+  <programme start="20261214151500 +0800" stop="20261214160000 +0800" channel="AllTV.ph">
+    <title lang="en">Senior High (rerun)</title>
+  </programme>
+  <programme start="20261214160000 +0800" stop="20261214173000 +0800" channel="AllTV.ph">
+    <title lang="en">Kapamilya Gold Hits</title>
+  </programme>
+  <programme start="20261214173000 +0800" stop="20261214174500 +0800" channel="AllTV.ph">
+    <title lang="en">TV Patrol Express</title>
+  </programme>
+  <programme start="20261214174500 +0800" stop="20261214183000 +0800" channel="AllTV.ph">
+    <title lang="en">Minute to Win It</title>
+  </programme>
+  <programme start="20261214183000 +0800" stop="20261214200000 +0800" channel="AllTV.ph">
+    <title lang="en">TV Patrol</title>
+  </programme>
+  <programme start="20261214200000 +0800" stop="20261214204500 +0800" channel="AllTV.ph">
+    <title lang="en">Coco Martin: Sigabo</title>
+  </programme>
+  <programme start="20261214204500 +0800" stop="20261214213000 +0800" channel="AllTV.ph">
+    <title lang="en">The Loyalty Game: Level Up!</title>
+  </programme>
+  <programme start="20261214213000 +0800" stop="20261214221500 +0800" channel="AllTV.ph">
+    <title lang="en">Love at First Spike</title>
+  </programme>
+  <programme start="20261214221500 +0800" stop="20261214230000 +0800" channel="AllTV.ph">
+    <title lang="en">Breeze by the Sea</title>
+  </programme>
+  <programme start="20261214230000 +0800" stop="20261215000000 +0800" channel="AllTV.ph">
+    <title lang="en">The World Tonight</title>
   </programme>
 </tv>
