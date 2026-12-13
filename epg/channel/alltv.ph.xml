@@ -6,66 +6,6 @@
     <display-name lang="en">All TV</display-name>
     <display-name lang="en">AllTV.ph</display-name>
   </channel>
-  <programme start="20261212050000 +0800" stop="20261212053000 +0800" channel="AllTV.ph">
-    <title lang="en">Tomorrow World</title>
-  </programme>
-  <programme start="20261212053000 +0800" stop="20261212060000 +0800" channel="AllTV.ph">
-    <title lang="en">Kapamilya Daily Mass</title>
-  </programme>
-  <programme start="20261212060000 +0800" stop="20261212063000 +0800" channel="AllTV.ph">
-    <title lang="en">LEGO City Adventures</title>
-  </programme>
-  <programme start="20261212063000 +0800" stop="20261212070000 +0800" channel="AllTV.ph">
-    <title lang="en">Crayon Shai Chan</title>
-  </programme>
-  <programme start="20261212070000 +0800" stop="20261212073000 +0800" channel="AllTV.ph">
-    <title lang="en">Team YeY! (rerun)</title>
-  </programme>
-  <programme start="20261212073000 +0800" stop="20261212083000 +0800" channel="AllTV.ph">
-    <title lang="en">Wansapanataym (rerun)</title>
-  </programme>
-  <programme start="20261212083000 +0800" stop="20261212093000 +0800" channel="AllTV.ph">
-    <title lang="en">Sagot ni Doc.</title>
-  </programme>
-  <programme start="20261212093000 +0800" stop="20261212101500 +0800" channel="AllTV.ph">
-    <title lang="en">Dapat Legal</title>
-  </programme>
-  <programme start="20261212101500 +0800" stop="20261212120000 +0800" channel="AllTV.ph">
-    <title lang="en">Blockbusters sa Umaga</title>
-  </programme>
-  <programme start="20261212120000 +0800" stop="20261212143000 +0800" channel="AllTV.ph">
-    <title lang="en">It's Showtime</title>
-  </programme>
-  <programme start="20261212143000 +0800" stop="20261212160000 +0800" channel="AllTV.ph">
-    <title lang="en">Kapamilya Action Sabado</title>
-  </programme>
-  <programme start="20261212160000 +0800" stop="20261212164500 +0800" channel="AllTV.ph">
-    <title lang="en">Tao Po!</title>
-  </programme>
-  <programme start="20261212164500 +0800" stop="20261212170000 +0800" channel="AllTV.ph">
-    <title lang="en">Philippines’ Oddest Job</title>
-  </programme>
-  <programme start="20261212170000 +0800" stop="20261212174500 +0800" channel="AllTV.ph">
-    <title lang="en">S.O.C.O.: Scene Of the Crime Operatives</title>
-  </programme>
-  <programme start="20261212174500 +0800" stop="20261212184500 +0800" channel="AllTV.ph">
-    <title lang="en">TV Patrol Weekend</title>
-  </programme>
-  <programme start="20261212184500 +0800" stop="20261212193000 +0800" channel="AllTV.ph">
-    <title lang="en">Ibang Level To!</title>
-  </programme>
-  <programme start="20261212193000 +0800" stop="20261212203000 +0800" channel="AllTV.ph">
-    <title lang="en">Kapamilya, Deal or No Deal (season 6)</title>
-  </programme>
-  <programme start="20261212203000 +0800" stop="20261212233000 +0800" channel="AllTV.ph">
-    <title lang="en">Share the Blessing: The 2026 ABS-CBN Studios and TV5 Entertainment Christmas Special (Part 1)</title>
-  </programme>
-  <programme start="20261212233000 +0800" stop="20261213003000 +0800" channel="AllTV.ph">
-    <title lang="en">MMK: Maaalala Mo Kaya (ALLTV2 and A2Z Only)</title>
-  </programme>
-  <programme start="20261212003000 +0800" stop="20261212023000 +0800" channel="AllTV.ph">
-    <title lang="en">Super Kapamilya Blockbusters (ALLTV2 Only)</title>
-  </programme>
   <programme start="20261213060000 +0800" stop="20261213070000 +0800" channel="AllTV.ph">
     <title lang="en">The Healing Eucharist</title>
   </programme>
@@ -407,5 +347,65 @@
   </programme>
   <programme start="20261218230500 +0800" stop="20261219000500 +0800" channel="AllTV.ph">
     <title lang="en">The World Tonight</title>
+  </programme>
+  <programme start="20261219050000 +0800" stop="20261219053000 +0800" channel="AllTV.ph">
+    <title lang="en">Tomorrow World</title>
+  </programme>
+  <programme start="20261219053000 +0800" stop="20261219060000 +0800" channel="AllTV.ph">
+    <title lang="en">Kapamilya Daily Mass</title>
+  </programme>
+  <programme start="20261219060000 +0800" stop="20261219063000 +0800" channel="AllTV.ph">
+    <title lang="en">LEGO City Adventures</title>
+  </programme>
+  <programme start="20261219063000 +0800" stop="20261219070000 +0800" channel="AllTV.ph">
+    <title lang="en">Crayon Shai Chan</title>
+  </programme>
+  <programme start="20261219070000 +0800" stop="20261219073000 +0800" channel="AllTV.ph">
+    <title lang="en">Team YeY! (rerun)</title>
+  </programme>
+  <programme start="20261219073000 +0800" stop="20261219083000 +0800" channel="AllTV.ph">
+    <title lang="en">Wansapanataym (rerun)</title>
+  </programme>
+  <programme start="20261219083000 +0800" stop="20261219093000 +0800" channel="AllTV.ph">
+    <title lang="en">Sagot ni Doc.</title>
+  </programme>
+  <programme start="20261219093000 +0800" stop="20261219101500 +0800" channel="AllTV.ph">
+    <title lang="en">Dapat Legal</title>
+  </programme>
+  <programme start="20261219101500 +0800" stop="20261219120000 +0800" channel="AllTV.ph">
+    <title lang="en">Blockbusters sa Umaga</title>
+  </programme>
+  <programme start="20261219120000 +0800" stop="20261219143000 +0800" channel="AllTV.ph">
+    <title lang="en">It's Showtime</title>
+  </programme>
+  <programme start="20261219143000 +0800" stop="20261219160000 +0800" channel="AllTV.ph">
+    <title lang="en">Kapamilya Action Sabado</title>
+  </programme>
+  <programme start="20261219160000 +0800" stop="20261219164500 +0800" channel="AllTV.ph">
+    <title lang="en">Tao Po!</title>
+  </programme>
+  <programme start="20261219164500 +0800" stop="20261219170000 +0800" channel="AllTV.ph">
+    <title lang="en">Philippines’ Oddest Job</title>
+  </programme>
+  <programme start="20261219170000 +0800" stop="20261219174500 +0800" channel="AllTV.ph">
+    <title lang="en">S.O.C.O.: Scene Of the Crime Operatives</title>
+  </programme>
+  <programme start="20261219174500 +0800" stop="20261219184500 +0800" channel="AllTV.ph">
+    <title lang="en">TV Patrol Weekend</title>
+  </programme>
+  <programme start="20261219184500 +0800" stop="20261219193000 +0800" channel="AllTV.ph">
+    <title lang="en">Ibang Level To!</title>
+  </programme>
+  <programme start="20261219193000 +0800" stop="20261219203000 +0800" channel="AllTV.ph">
+    <title lang="en">Kapamilya, Deal or No Deal (season 6)</title>
+  </programme>
+  <programme start="20261219203000 +0800" stop="20261219230000 +0800" channel="AllTV.ph">
+    <title lang="en">Share the Blessing: The 2026 ABS-CBN Studios and TV5 Entertainment Christmas Special (Part 1)</title>
+  </programme>
+  <programme start="20261219230000 +0800" stop="20261220000000 +0800" channel="AllTV.ph">
+    <title lang="en">Matteo G. Primetime (Special Timeslot)</title>
+  </programme>
+  <programme start="20261219000000 +0800" stop="20261219020000 +0800" channel="AllTV.ph">
+    <title lang="en">Super Kapamilya Blockbusters (Special Timeslot)</title>
   </programme>
 </tv>
