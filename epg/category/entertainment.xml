@@ -6,72 +6,6 @@
     <display-name lang="en">All TV</display-name>
     <display-name lang="en">AllTV.ph</display-name>
   </channel>
-  <programme start="20261228053000 +0800" stop="20261228060000 +0800" channel="AllTV.ph">
-    <title lang="en">Kapamilya Simbang Gabi 2026</title>
-  </programme>
-  <programme start="20261228060000 +0800" stop="20261228073000 +0800" channel="AllTV.ph">
-    <title lang="en">Knowledge Channel School Anywhere</title>
-  </programme>
-  <programme start="20261228073000 +0800" stop="20261228080000 +0800" channel="AllTV.ph">
-    <title lang="en">The Flying House</title>
-  </programme>
-  <programme start="20261228080000 +0800" stop="20261228083000 +0800" channel="AllTV.ph">
-    <title lang="en">Superbook Reimagined (season 5)</title>
-  </programme>
-  <programme start="20261228083000 +0800" stop="20261228103000 +0800" channel="AllTV.ph">
-    <title lang="en">Blockbusters sa Umaga</title>
-  </programme>
-  <programme start="20261228103000 +0800" stop="20261228110000 +0800" channel="AllTV.ph">
-    <title lang="en">ALLTV2 News: Mabilis Lang 'To</title>
-  </programme>
-  <programme start="20261228110000 +0800" stop="20261228120000 +0800" channel="AllTV.ph">
-    <title lang="en">Gandang Mornings with Ate Koring</title>
-  </programme>
-  <programme start="20261228120000 +0800" stop="20261228143000 +0800" channel="AllTV.ph">
-    <title lang="en">It's Showtime</title>
-  </programme>
-  <programme start="20261228143000 +0800" stop="20261228151500 +0800" channel="AllTV.ph">
-    <title lang="en">Mommy Guard</title>
-  </programme>
-  <programme start="20261228151500 +0800" stop="20261228160000 +0800" channel="AllTV.ph">
-    <title lang="en">What Lies Beneath? (rerun)</title>
-  </programme>
-  <programme start="20261228160000 +0800" stop="20261228173000 +0800" channel="AllTV.ph">
-    <title lang="en">Kapamilya Gold Hits</title>
-  </programme>
-  <programme start="20261228173000 +0800" stop="20261228174500 +0800" channel="AllTV.ph">
-    <title lang="en">TV Patrol Express</title>
-  </programme>
-  <programme start="20261228174500 +0800" stop="20261228183000 +0800" channel="AllTV.ph">
-    <title lang="en">Minute to Win It</title>
-  </programme>
-  <programme start="20261228183000 +0800" stop="20261228200000 +0800" channel="AllTV.ph">
-    <title lang="en">TV Patrol</title>
-  </programme>
-  <programme start="20261228200000 +0800" stop="20261228205000 +0800" channel="AllTV.ph">
-    <title lang="en">Coco Martin: Sigabo</title>
-  </programme>
-  <programme start="20261228205000 +0800" stop="20261228214000 +0800" channel="AllTV.ph">
-    <title lang="en">The Loyalty Game: Level Up!</title>
-  </programme>
-  <programme start="20261228214000 +0800" stop="20261228222500 +0800" channel="AllTV.ph">
-    <title lang="en">Love at First Spike</title>
-  </programme>
-  <programme start="20261228222500 +0800" stop="20261228230000 +0800" channel="AllTV.ph">
-    <title lang="en">Breeze by the Sea</title>
-  </programme>
-  <programme start="20261228230000 +0800" stop="20261228233000 +0800" channel="AllTV.ph">
-    <title lang="en">The World Tonight</title>
-  </programme>
-  <programme start="20261228233000 +0800" stop="20261229003000 +0800" channel="AllTV.ph">
-    <title lang="en">The Healing Eucharist: Christmas Eve Mass (December 24)</title>
-  </programme>
-  <programme start="20261228003000 +0800" stop="20261228010000 +0800" channel="AllTV.ph">
-    <title lang="en">Kapamilya Christmas Eve Mass (December 25)</title>
-  </programme>
-  <programme start="20261228010000 +0800" stop="20261228020000 +0800" channel="AllTV.ph">
-    <title lang="en">Sign-off (December 25)</title>
-  </programme>
   <programme start="20261229053000 +0800" stop="20261229060000 +0800" channel="AllTV.ph">
     <title lang="en">Kapamilya Simbang Gabi 2026</title>
   </programme>
@@ -120,23 +54,23 @@
   <programme start="20261229205000 +0800" stop="20261229214000 +0800" channel="AllTV.ph">
     <title lang="en">The Loyalty Game: Level Up!</title>
   </programme>
-  <programme start="20261229214000 +0800" stop="20261229222500 +0800" channel="AllTV.ph">
+  <programme start="20261229214000 +0800" stop="20261229221500 +0800" channel="AllTV.ph">
     <title lang="en">Love at First Spike</title>
   </programme>
-  <programme start="20261229222500 +0800" stop="20261229230000 +0800" channel="AllTV.ph">
+  <programme start="20261229221500 +0800" stop="20261229230000 +0800" channel="AllTV.ph">
     <title lang="en">Breeze by the Sea</title>
   </programme>
-  <programme start="20261229230000 +0800" stop="20261229233000 +0800" channel="AllTV.ph">
-    <title lang="en">The World Tonight</title>
+  <programme start="20261229230000 +0800" stop="20261230000500 +0800" channel="AllTV.ph">
+    <title lang="en">Salubong 2027: The ABS-CBN New Year Countdown</title>
   </programme>
-  <programme start="20261229233000 +0800" stop="20261230003000 +0800" channel="AllTV.ph">
-    <title lang="en">The Healing Eucharist: Christmas Eve Mass (December 24)</title>
+  <programme start="20261229000500 +0800" stop="20261229010500 +0800" channel="AllTV.ph">
+    <title lang="en">The Healing Eucharist: New Year's Eve Mass (December 24)</title>
   </programme>
-  <programme start="20261229003000 +0800" stop="20261229010000 +0800" channel="AllTV.ph">
-    <title lang="en">Kapamilya Christmas Eve Mass (December 25)</title>
+  <programme start="20261229010500 +0800" stop="20261229013500 +0800" channel="AllTV.ph">
+    <title lang="en">Kapamilya New Year's Eve Mass (December 25)</title>
   </programme>
-  <programme start="20261229010000 +0800" stop="20261229020000 +0800" channel="AllTV.ph">
-    <title lang="en">Sign-off (December 25)</title>
+  <programme start="20261229013500 +0800" stop="20261229023500 +0800" channel="AllTV.ph">
+    <title lang="en">Sign-off (January 1, 2027)</title>
   </programme>
   <programme start="20261230053000 +0800" stop="20261230060000 +0800" channel="AllTV.ph">
     <title lang="en">Kapamilya Simbang Gabi 2026</title>
@@ -186,23 +120,23 @@
   <programme start="20261230205000 +0800" stop="20261230214000 +0800" channel="AllTV.ph">
     <title lang="en">The Loyalty Game: Level Up!</title>
   </programme>
-  <programme start="20261230214000 +0800" stop="20261230222500 +0800" channel="AllTV.ph">
+  <programme start="20261230214000 +0800" stop="20261230221500 +0800" channel="AllTV.ph">
     <title lang="en">Love at First Spike</title>
   </programme>
-  <programme start="20261230222500 +0800" stop="20261230230000 +0800" channel="AllTV.ph">
+  <programme start="20261230221500 +0800" stop="20261230230000 +0800" channel="AllTV.ph">
     <title lang="en">Breeze by the Sea</title>
   </programme>
-  <programme start="20261230230000 +0800" stop="20261230233000 +0800" channel="AllTV.ph">
-    <title lang="en">The World Tonight</title>
+  <programme start="20261230230000 +0800" stop="20261231000500 +0800" channel="AllTV.ph">
+    <title lang="en">Salubong 2027: The ABS-CBN New Year Countdown</title>
   </programme>
-  <programme start="20261230233000 +0800" stop="20261231003000 +0800" channel="AllTV.ph">
-    <title lang="en">The Healing Eucharist: Christmas Eve Mass (December 24)</title>
+  <programme start="20261230000500 +0800" stop="20261230010500 +0800" channel="AllTV.ph">
+    <title lang="en">The Healing Eucharist: New Year's Eve Mass (December 24)</title>
   </programme>
-  <programme start="20261230003000 +0800" stop="20261230010000 +0800" channel="AllTV.ph">
-    <title lang="en">Kapamilya Christmas Eve Mass (December 25)</title>
+  <programme start="20261230010500 +0800" stop="20261230013500 +0800" channel="AllTV.ph">
+    <title lang="en">Kapamilya New Year's Eve Mass (December 25)</title>
   </programme>
-  <programme start="20261230010000 +0800" stop="20261230020000 +0800" channel="AllTV.ph">
-    <title lang="en">Sign-off (December 25)</title>
+  <programme start="20261230013500 +0800" stop="20261230023500 +0800" channel="AllTV.ph">
+    <title lang="en">Sign-off (January 1, 2027)</title>
   </programme>
   <programme start="20261231053000 +0800" stop="20261231060000 +0800" channel="AllTV.ph">
     <title lang="en">Kapamilya Simbang Gabi 2026</title>
@@ -252,23 +186,23 @@
   <programme start="20261231205000 +0800" stop="20261231214000 +0800" channel="AllTV.ph">
     <title lang="en">The Loyalty Game: Level Up!</title>
   </programme>
-  <programme start="20261231214000 +0800" stop="20261231222500 +0800" channel="AllTV.ph">
+  <programme start="20261231214000 +0800" stop="20261231221500 +0800" channel="AllTV.ph">
     <title lang="en">Love at First Spike</title>
   </programme>
-  <programme start="20261231222500 +0800" stop="20261231230000 +0800" channel="AllTV.ph">
+  <programme start="20261231221500 +0800" stop="20261231230000 +0800" channel="AllTV.ph">
     <title lang="en">Breeze by the Sea</title>
   </programme>
-  <programme start="20261231230000 +0800" stop="20261231233000 +0800" channel="AllTV.ph">
-    <title lang="en">The World Tonight</title>
+  <programme start="20261231230000 +0800" stop="20270101000500 +0800" channel="AllTV.ph">
+    <title lang="en">Salubong 2027: The ABS-CBN New Year Countdown</title>
   </programme>
-  <programme start="20261231233000 +0800" stop="20270101003000 +0800" channel="AllTV.ph">
-    <title lang="en">The Healing Eucharist: Christmas Eve Mass (December 24)</title>
+  <programme start="20261231000500 +0800" stop="20261231010500 +0800" channel="AllTV.ph">
+    <title lang="en">The Healing Eucharist: New Year's Eve Mass (December 24)</title>
   </programme>
-  <programme start="20261231003000 +0800" stop="20261231010000 +0800" channel="AllTV.ph">
-    <title lang="en">Kapamilya Christmas Eve Mass (December 25)</title>
+  <programme start="20261231010500 +0800" stop="20261231013500 +0800" channel="AllTV.ph">
+    <title lang="en">Kapamilya New Year's Eve Mass (December 25)</title>
   </programme>
-  <programme start="20261231010000 +0800" stop="20261231020000 +0800" channel="AllTV.ph">
-    <title lang="en">Sign-off (December 25)</title>
+  <programme start="20261231013500 +0800" stop="20261231023500 +0800" channel="AllTV.ph">
+    <title lang="en">Sign-off (January 1, 2027)</title>
   </programme>
   <programme start="20270101053000 +0800" stop="20270101060000 +0800" channel="AllTV.ph">
     <title lang="en">Kapamilya Simbang Gabi 2026</title>
@@ -318,23 +252,23 @@
   <programme start="20270101205000 +0800" stop="20270101214000 +0800" channel="AllTV.ph">
     <title lang="en">The Loyalty Game: Level Up!</title>
   </programme>
-  <programme start="20270101214000 +0800" stop="20270101222500 +0800" channel="AllTV.ph">
+  <programme start="20270101214000 +0800" stop="20270101221500 +0800" channel="AllTV.ph">
     <title lang="en">Love at First Spike</title>
   </programme>
-  <programme start="20270101222500 +0800" stop="20270101230000 +0800" channel="AllTV.ph">
+  <programme start="20270101221500 +0800" stop="20270101230000 +0800" channel="AllTV.ph">
     <title lang="en">Breeze by the Sea</title>
   </programme>
-  <programme start="20270101230000 +0800" stop="20270101233000 +0800" channel="AllTV.ph">
-    <title lang="en">The World Tonight</title>
+  <programme start="20270101230000 +0800" stop="20270102000500 +0800" channel="AllTV.ph">
+    <title lang="en">Salubong 2027: The ABS-CBN New Year Countdown</title>
   </programme>
-  <programme start="20270101233000 +0800" stop="20270102003000 +0800" channel="AllTV.ph">
-    <title lang="en">The Healing Eucharist: Christmas Eve Mass (December 24)</title>
+  <programme start="20270101000500 +0800" stop="20270101010500 +0800" channel="AllTV.ph">
+    <title lang="en">The Healing Eucharist: New Year's Eve Mass (December 24)</title>
   </programme>
-  <programme start="20270101003000 +0800" stop="20270101010000 +0800" channel="AllTV.ph">
-    <title lang="en">Kapamilya Christmas Eve Mass (December 25)</title>
+  <programme start="20270101010500 +0800" stop="20270101013500 +0800" channel="AllTV.ph">
+    <title lang="en">Kapamilya New Year's Eve Mass (December 25)</title>
   </programme>
-  <programme start="20270101010000 +0800" stop="20270101020000 +0800" channel="AllTV.ph">
-    <title lang="en">Sign-off (December 25)</title>
+  <programme start="20270101013500 +0800" stop="20270101023500 +0800" channel="AllTV.ph">
+    <title lang="en">Sign-off (January 1, 2027)</title>
   </programme>
   <programme start="20270102050000 +0800" stop="20270102053000 +0800" channel="AllTV.ph">
     <title lang="en">Tomorrow World</title>
@@ -450,7 +384,73 @@
   <programme start="20270103220000 +0800" stop="20270103230000 +0800" channel="AllTV.ph">
     <title lang="en">MMK: Maalaala Mo Kaya</title>
   </programme>
-  <programme start="20270103230000 +0800" stop="20270104031500 +0800" channel="AllTV.ph">
-    <title lang="en">Metro Manila Film Festival 2026: Gabi Ng Parangal (December 27)</title>
+  <programme start="20270103230000 +0800" stop="20270104051500 +0800" channel="AllTV.ph">
+    <title lang="en">52nd Metro Manila Film Festival Gabi Ng Parangal (January 3, 2027)</title>
+  </programme>
+  <programme start="20270104053000 +0800" stop="20270104060000 +0800" channel="AllTV.ph">
+    <title lang="en">Kapamilya Simbang Gabi 2026</title>
+  </programme>
+  <programme start="20270104060000 +0800" stop="20270104073000 +0800" channel="AllTV.ph">
+    <title lang="en">Knowledge Channel School Anywhere</title>
+  </programme>
+  <programme start="20270104073000 +0800" stop="20270104080000 +0800" channel="AllTV.ph">
+    <title lang="en">The Flying House</title>
+  </programme>
+  <programme start="20270104080000 +0800" stop="20270104083000 +0800" channel="AllTV.ph">
+    <title lang="en">Superbook Reimagined (season 5)</title>
+  </programme>
+  <programme start="20270104083000 +0800" stop="20270104103000 +0800" channel="AllTV.ph">
+    <title lang="en">Blockbusters sa Umaga</title>
+  </programme>
+  <programme start="20270104103000 +0800" stop="20270104110000 +0800" channel="AllTV.ph">
+    <title lang="en">ALLTV2 News: Mabilis Lang 'To</title>
+  </programme>
+  <programme start="20270104110000 +0800" stop="20270104120000 +0800" channel="AllTV.ph">
+    <title lang="en">Gandang Mornings with Ate Koring</title>
+  </programme>
+  <programme start="20270104120000 +0800" stop="20270104143000 +0800" channel="AllTV.ph">
+    <title lang="en">It's Showtime</title>
+  </programme>
+  <programme start="20270104143000 +0800" stop="20270104151500 +0800" channel="AllTV.ph">
+    <title lang="en">Mommy Guard</title>
+  </programme>
+  <programme start="20270104151500 +0800" stop="20270104160000 +0800" channel="AllTV.ph">
+    <title lang="en">What Lies Beneath? (rerun)</title>
+  </programme>
+  <programme start="20270104160000 +0800" stop="20270104173000 +0800" channel="AllTV.ph">
+    <title lang="en">Kapamilya Gold Hits</title>
+  </programme>
+  <programme start="20270104173000 +0800" stop="20270104174500 +0800" channel="AllTV.ph">
+    <title lang="en">TV Patrol Express</title>
+  </programme>
+  <programme start="20270104174500 +0800" stop="20270104183000 +0800" channel="AllTV.ph">
+    <title lang="en">Minute to Win It</title>
+  </programme>
+  <programme start="20270104183000 +0800" stop="20270104200000 +0800" channel="AllTV.ph">
+    <title lang="en">TV Patrol</title>
+  </programme>
+  <programme start="20270104200000 +0800" stop="20270104205000 +0800" channel="AllTV.ph">
+    <title lang="en">Coco Martin: Sigabo</title>
+  </programme>
+  <programme start="20270104205000 +0800" stop="20270104214000 +0800" channel="AllTV.ph">
+    <title lang="en">The Loyalty Game: Level Up!</title>
+  </programme>
+  <programme start="20270104214000 +0800" stop="20270104221500 +0800" channel="AllTV.ph">
+    <title lang="en">Love at First Spike</title>
+  </programme>
+  <programme start="20270104221500 +0800" stop="20270104230000 +0800" channel="AllTV.ph">
+    <title lang="en">Breeze by the Sea</title>
+  </programme>
+  <programme start="20270104230000 +0800" stop="20270105000500 +0800" channel="AllTV.ph">
+    <title lang="en">Salubong 2027: The ABS-CBN New Year Countdown</title>
+  </programme>
+  <programme start="20270104000500 +0800" stop="20270104010500 +0800" channel="AllTV.ph">
+    <title lang="en">The Healing Eucharist: New Year's Eve Mass (December 24)</title>
+  </programme>
+  <programme start="20270104010500 +0800" stop="20270104013500 +0800" channel="AllTV.ph">
+    <title lang="en">Kapamilya New Year's Eve Mass (December 25)</title>
+  </programme>
+  <programme start="20270104013500 +0800" stop="20270104023500 +0800" channel="AllTV.ph">
+    <title lang="en">Sign-off (January 1, 2027)</title>
   </programme>
 </tv>
